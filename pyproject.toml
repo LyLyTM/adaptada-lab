@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptada-lab"
+version = "0.1.0"
+description = "Exact finite analogue of the cascade for adaptive data analysis beyond the privacy barrier: leaderboard mechanisms, kernel corrections, energy mistake bound"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["adaptada_lab"]
